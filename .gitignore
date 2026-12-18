@@ -1,0 +1,12 @@
+
+# File konfigurasi database
+/config.php
+
+# File rahasia dan environment
+.env
+
+# File profil pengguna
+/uploads/profil/
+
+# File log
+*.log
